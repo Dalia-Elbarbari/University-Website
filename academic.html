@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Academic &#124; Bright Future University</title>
+    <link rel="icon" type="image/x-icon" href="/images/logo.jpeg">
+    <link rel="stylesheet" href="university.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="university.js" defer></script>
+</head>
+
+<body id="AcademicBody">
+    <main>
+        <header>
+            <div class="header">
+                <div class="header-left">
+                    <div class="logo"><img src="images/logo.jpeg" alt="logo"></div>
+                    <nav>
+                        <ul>
+                            <li class="dropdown">
+                                <a href="index.html" class="dropbtn">Home &#9662;</a>
+                                <div class="dropdown-content">
+                                    <a href="news&events.html">News&amp;Events</a>
+                                </div>
+                            </li>
+                            <li><a href="about-us.html"> About us</a></li>
+                            <li class="dropdown">
+                                <a href="admission.html" class="dropbtn">Admission &#9662;</a>
+                                <div class="dropdown-content">
+                                    <a href="apply-now.html">Apply Now</a>
+                                    <a href="transportation.html">Transportation</a>
+                                    <a href="dorms.html">Dorms</a>
+                                </div>
+                            </li>
+                            <li class="dropdown">
+                                <a href="academic.html" class="dropbtn">Academic &#9662;</a>
+                                <div class="dropdown-content">
+                                    <a href="faculties.html">Faculties</a>
+                                    <a href="internships.html">Internships</a>
+                                </div>
+                            </li>
+                            <li class="dropdown">
+                                <a href="student-life.html" class="dropbtn">Student life &#9662;</a>
+                                <div class="dropdown-content">
+                                    <a href="clubs.html">Clubs</a>
+                                    <a href="activities.html">Activities</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+    
+                <div class="search-container">
+                    <input type="text" placeholder="Search...">
+                    <button class="fa fa-search"></button>
+    
+                </div>
+    
+                <button class="signup-button" onclick="openSignupForm()">Sign Up</button>
+                <div id="signUpModal" class="modal">
+                    <div class="modal-content">
+                        <span class="close">&times;</span>
+                        <form>
+                            <label for="first-name">First Name:</label>
+                            <input type="text" id="first-name" name="first-name" required>
+    
+                            <label for="last-name">Last Name:</label>
+                            <input type="text" id="last-name" name="last-name" required>
+    
+                            <fieldset>
+                                <legend>Gender</legend>
+                                <input type="radio" name="Gender" id="Male" value="male">Male<br>
+                                <input type="radio" name="Gender" id="Female" value="female">Female
+                            </fieldset>
+    
+                            <label for="BDate">Birth Date</label>
+                            <input type="date" name="BDate" id="BDate">
+    
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+    
+                            <label for="password">Password:</label>
+                            <input type="password" id="password" name="password" required>
+    
+                            <button type="submit">Sign Up</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+    
+    
+            <div class="breadcrumb">
+                <a href="index.html"> Home </a> &gt; Academic       
+                  </div>
+
+        </header>
+
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <img src="images/introimage.jpeg" class="showimages" alt="Academic and faculties photos">
+            </div>
+
+            <div class="mySlides fade">
+                <img src="images/img2.jpeg" class="showimages" alt="Academic and faculties photos">
+            </div>
+
+            <div class="mySlides fade">
+                <img src="images/img3.jpeg" class="showimages" alt="Academic and faculties photos">
+            </div>
+
+            <div class="mySlides fade">
+                <img src="images/img4.jpeg" class="showimages" alt="Academic and faculties photos">
+            </div>
+
+        </div>
+
+        <script src="university.js"></script>
+
+        <div class="page1">
+            <div class="border-image1">
+                <img src="images/Faculties.jpeg" alt="Faculties image " class="page-image">
+                <p class="facilities-text">
+                    Faculties of the University <br>
+                    The university is home to a wide range of faculties, each offering unique programs and opportunities
+                    for students.
+                    These include the Faculty of Science, Faculty of Engineering, Faculty of Medicine, Faculty of Arts,
+                    Faculty of Business, and many more.
+                    Each faculty is equipped with modern facilities and staffed by experienced professionals who are
+                    dedicated to academic excellence and student success.
+                    Students are encouraged to explore their interests and develop their skills through hands-on
+                    learning, research, and extracurricular activities
+                    tap to learn more about <a href="faculties.html" target="_blank" class="no-underline">Faculties</a>
+                    .
+                </p>
+            </div>
+        </div>
+
+        <div class="page2">
+            <div class="border-image2">
+                <div class="content-box">
+                    <p class="internships-text">
+                        Internships<br>
+                        Internships provide students with valuable real-world experience in their field of study.
+                        Through internships, students have the opportunity to apply the knowledge they've gained in the
+                        classroom to professional environments.
+                        They can work with companies, organizations, or research institutions to develop practical
+                        skills, build networks, and enhance their career prospects.
+                        Internships are a key part of academic and personal development, often leading to job offers and
+                        deeper understanding of future career paths.
+                        tap to learn more about <a href="Internships.html" target="_blank"
+                            class="no-underline">Internships</a>.
+                    </p>
+                    <img src="images/internships.jpeg" alt="Internships image" class="page-image">
+                </div>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <div class="form-text">
+                <h2>Feedback</h2>
+                <p>
+                    This form is designed to collect variable feedback from students to inhance the quality of service
+                    and academic life at the university . We value your opinion , so please fill out this form
+                </p>
+            </div>
+            <form>
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="Email" name="email" required>
+
+                <label for="faculty">Faculty:</label>
+                <input type="text" id="faculty" name="faculty" required>
+
+                <label for="year">Year of Study:</label>
+                <input type="text" id="year" name="year" required>
+
+                <label for="rating">Rating:</label>
+                <input type="number" id="rating" name="rating" min="1" max="5" required>
+
+                <label for="feedback">Additional Feedback:</label>
+                <textarea id="feedback" name="feedback" rows="4"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container-footer">
+            <div>
+                <img src="images/logo.jpeg" alt="logo">
+            </div>
+            <div class="name">
+                <h2>Bright <br> Future <br> University</h2>
+            </div>
+
+            <div>
+                <h2>Contact Us</h2>
+                <address>
+                    Email: <a href="mailto:webmaster@example.com">info@Bright Future</a><br>
+                    hotline:<a href="#"> +20 1123</a><br>
+                </address>
+                <a href="https://www.facebook.com" class="fa fa-facebook" target="_blank"></a>
+                <a href="https://www.instagram.com" class="fa fa-instagram" target="_blank"></a>
+                <a href="https://www.linkedin.com" class="fa fa-linkedin" target="_blank"></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Activities &#124; Bright Future University</title>
+    <meta charset="utf-8">
+    <link rel="icon" type="image/x-icon" href="/images/logo.jpeg">
+    <link rel="stylesheet" href="university.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="university.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <div class="header-left">
+                <div class="logo"><img src="images/logo.jpeg" alt="logo"></div>
+                <nav>
+                    <ul>
+                        <li class="dropdown">
+                            <a href="index.html" class="dropbtn">Home &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="news&events.html">News&amp;Events</a>
+                            </div>
+                        </li>
+                        <li><a href="about-us.html"> About us</a></li>
+                        <li class="dropdown">
+                            <a href="admission.html" class="dropbtn">Admission &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="apply-now.html">Apply Now</a>
+                                <a href="transportation.html">Transportation</a>
+                                <a href="dorms.html">Dorms</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="academic.html" class="dropbtn">Academic &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="faculties.html">Faculties</a>
+                                <a href="internships.html">Internships</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="student-life.html" class="dropbtn">Student life &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="clubs.html">Clubs</a>
+                                <a href="activities.html">Activities</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button class="fa fa-search"></button>
+
+            </div>
+
+            <button class="signup-button" onclick="openSignupForm()">Sign Up</button>
+            <div id="signUpModal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <form>
+                        <label for="first-name">First Name:</label>
+                        <input type="text" id="first-name" name="first-name" required>
+
+                        <label for="last-name">Last Name:</label>
+                        <input type="text" id="last-name" name="last-name" required>
+
+                        <fieldset>
+                            <legend>Gender</legend>
+                            <input type="radio" name="Gender" id="Male" value="male">Male<br>
+                            <input type="radio" name="Gender" id="Female" value="female">Female
+                        </fieldset>
+
+                        <label for="BDate">Birth Date</label>
+                        <input type="date" name="BDate" id="BDate">
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required>
+
+                        <button type="submit">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> &gt; <a href="student-life.html"> Student life </a>&gt; Activities
+        </div>
+    </header>
+
+    <main>
+
+        <div class="activity-slideshow-container">
+            <div class="activity-slide">
+                <img src="/images/craft.jpeg" alt="craft">
+            </div>
+            <div class="activity-slide">
+                <img src="/images/bookfair.jpeg" alt="bookfair">
+            </div>
+            <div class="activity-slide">
+                <img src="/images/football.jpeg" alt="football">
+            </div>
+            <div class="activity-slide">
+                <img src="/images/concert.jpeg" alt="concert">
+            </div>
+            <div class="activity-slide">
+                <img src="/images/charity.jpeg" alt="charity">
+            </div>
+
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+        </div>
+
+        <table class="activity-table">
+            <tr>
+                <th>Activity</th>
+                <th>Date</th>
+                <th>Location</th>
+                <th>Category</th>
+                <th>Ticket Price</th>
+            </tr>
+            <tr>
+                <td>Book Fair</td>
+                <td>May 10</td>
+                <td>Main Hall</td>
+                <td>Cultural</td>
+                <td>50 EGP</td>
+            </tr>
+            <tr>
+                <td>Craft Workshop</td>
+                <td>May 25</td>
+                <td>Campus</td>
+                <td>Creative</td>
+                <td>100 EGP</td>
+            </tr>
+            <tr>
+                <td>Football Tournament</td>
+                <td>May 15</td>
+                <td>Stadium</td>
+                <td>Sports</td>
+                <td>75 EGP</td>
+            </tr>
+            <tr>
+                <td>Concert</td>
+                <td>May 20</td>
+                <td>Theatre</td>
+                <td>Entertainment</td>
+                <td>150 EGP</td>
+            </tr>
+            <tr>
+                <td>Charity Event</td>
+                <td>May 30</td>
+                <td>University Square</td>
+                <td>Volunteering</td>
+                <td>Free</td>
+            </tr>
+
+        </table>
+
+        <div class="activity-widgt">
+            <h1>More details</h1>
+            <details>
+                <summary>Book Fair</summary>
+                <p>The Book Fair is an exciting event where book lovers can explore a wide range of literature, from
+                    fiction to non-fiction, spanning multiple genres. It brings together authors, publishers, and
+                    readers in one place, creating a vibrant atmosphere for literary enthusiasts. <br><br>
+
+                    During the event, visitors will have the opportunity to meet famous authors, attend book signings,
+                    and participate in special talks and workshops. Whether you're looking for your next favorite book
+                    or seeking inspiration for your writing, the Book Fair has something for everyone. <br><br>
+
+                    There are also interactive sessions like storytelling for children and panel discussions for
+                    aspiring writers, making it a wonderful experience for people of all ages.
+                </p>
+            </details>
+
+            <details>
+                <summary>Craft Workshop</summary>
+                <p>
+                    The Craft Workshop is an opportunity to tap into your creative side and learn new skills. The
+                    workshop offers a variety of craft activities, including painting, sculpting, and making jewelry,
+                    perfect for individuals looking to explore their artistic talents. <br><br>
+
+                    Participants will be provided with all the necessary materials, and instructors will guide you step
+                    by step in creating your own piece of art. Whether you're a beginner or an experienced crafter,
+                    you'll have a chance to make something truly unique. <br><br>
+
+                    This workshop is a fantastic way to meet new people and try something new in a relaxed, creative
+                    environment. Plus, you can take home whatever you make!
+                </p>
+            </details>
+            <details>
+                <summary>Football Tournament</summary>
+                <p>The Football Tournament is a competitive yet friendly event that brings together teams from all over
+                    the university and the local community. It's a great opportunity for sports enthusiasts to showcase
+                    their football skills while enjoying a fun, high-energy atmosphere. <br><br>
+
+                    Matches will take place throughout the day, and the final game will determine the champion. Whether
+                    you are playing or cheering from the sidelines, it's an event filled with excitement and team
+                    spirit. <br><br>
+
+                    This is also an excellent chance to build teamwork, meet new people, and support your favorite teams
+                    as they battle for victory.</p>
+            </details>
+            <details>
+                <summary>Charity Event</summary>
+                <p>The Charity Event is dedicated to raising funds and awareness for various local charities and
+                    community initiatives. It's a perfect way to give back and make a positive impact in the lives of
+                    those who need it most.<br><br>
+
+                    The event will feature live performances, donation drives, charity auctions, and much more. Every
+                    little contribution helps, and attendees will have plenty of ways to get involved and support the
+                    cause. <br><br>
+
+                    The Charity Event is all about community, compassion, and coming together to make a difference. It's
+                    a feel-good occasion that also allows you to enjoy great entertainment while supporting important
+                    causes.</p>
+            </details>
+            <details>
+                <summary>Concert</summary>
+                <p>The Concert will be a night to remember, filled with live music from both local and international
+                    artists. Featuring a variety of musical genres, from pop to classical, it promises to deliver an
+                    unforgettable experience for music lovers of all tastes. <br><br>
+
+                    The concert will take place at the university's theatre, providing an intimate setting for the
+                    performances. Expect beautiful music, great company, and a fun atmosphere throughout the evening.
+                    <br><br>
+
+                    Tickets for the concert are available now, so be sure to grab yours early to secure your spot at
+                    this fantastic event. Whether you enjoy upbeat tunes or soulful melodies, the concert will have
+                    something for everyone.
+                </p>
+            </details>
+        </div>
+
+        <div class="join-activity">
+            <h1>Join an Activity</h1>
+            <form>
+                <div class="activity-content">
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" name="full-name" required>
+
+                    <label for="phone-number">Phone Number:</label>
+                    <input type="text" id="phone-number" name="phone-number" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" required>
+
+                    <label for="activity">Select Activity:</label>
+                    <select id="activity" name="activity" required>
+                        <option value="" disabled selected>Choose an activity</option>
+                        <option value="Book">Book Fair</option>
+                        <option value="Crafts">Craft Workshop</option>
+                        <option value="sports">Football Tournament</option>
+                        <option value="charity">Charity Event</option>
+                        <option value="music">Concert</option>
+                    </select>
+
+                    <label for="previous-participation">Have you participated before?</label>
+                    <select id="previous-participation" name="previous-participation" required>
+                        <option value="" disabled selected>Select an option</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                    
+                    <label for="ticket-count">Number of Tickets:</label>
+                    <input type="number" id="ticket-count" name="ticket-count" min="1" value="1" required>
+                </div>
+
+                <div class="buttons-container">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </div>
+            </form>
+        </div>
+
+    </main>
+
+    <footer>
+        <div class="container-footer">
+            <div>
+                <img src="images/logo.jpeg" alt="logo">
+            </div>
+            <div class="name">
+                <h2>Bright <br> Future <br> University</h2>
+            </div>
+
+            <div>
+                <h2>Contact Us</h2>
+                <address>
+                    Email: <a href="mailto:webmaster@example.com">info@Bright Future</a><br>
+                    hotline:<a href="#"> +20 1123</a><br>
+                </address>
+                <a href="https://www.facebook.com" class="fa fa-facebook" target="_blank"></a>
+                <a href="https://www.instagram.com" class="fa fa-instagram" target="_blank"></a>
+                <a href="https://www.linkedin.com" class="fa fa-linkedin" target="_blank"></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

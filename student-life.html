@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Student life &#124; Bright Future University</title>
+    <meta charset="utf-8">
+    <link rel="icon" type="image/x-icon" href="/images/logo.jpeg">
+    <link rel="stylesheet" href="university.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="university.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <div class="header-left">
+                <div class="logo"><img src="images/logo.jpeg" alt="logo"></div>
+                <nav>
+                    <ul>
+                        <li class="dropdown">
+                            <a href="index.html" class="dropbtn">Home &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="news&events.html">News&amp;Events</a>
+                            </div>
+                        </li>
+                        <li><a href="about-us.html"> About us</a></li>
+                        <li class="dropdown">
+                            <a href="admission.html" class="dropbtn">Admission &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="apply-now.html">Apply Now</a>
+                                <a href="transportation.html">Transportation</a>
+                                <a href="dorms.html">Dorms</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="academic.html" class="dropbtn">Academic &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="faculties.html">Faculties</a>
+                                <a href="internships.html">Internships</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="student-life.html" class="dropbtn">Student life &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="clubs.html">Clubs</a>
+                                <a href="activities.html">Activities</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button class="fa fa-search"></button>
+
+            </div>
+
+            <button class="signup-button" onclick="openSignupForm()">Sign Up</button>
+            <div id="signUpModal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <form>
+                        <label for="first-name">First Name:</label>
+                        <input type="text" id="first-name" name="first-name" required>
+
+                        <label for="last-name">Last Name:</label>
+                        <input type="text" id="last-name" name="last-name" required>
+
+                        <fieldset>
+                            <legend>Gender</legend>
+                            <input type="radio" name="Gender" id="Male" value="male">Male<br>
+                            <input type="radio" name="Gender" id="Female" value="female">Female
+                        </fieldset>
+
+                        <label for="BDate">Birth Date</label>
+                        <input type="date" name="BDate" id="BDate">
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required>
+
+                        <button type="submit">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="breadcrumb"><a href="index.html">Home</a> &gt; student life</div>
+
+    </header>
+
+    <main>
+        <div class="top">
+            <h1 class="trans">Student life</h1>
+        </div>
+        <h1>About Student life</h1>
+        <p>
+            Get the most out of life as a student in Bright Future, where student life goes beyond classrooms and
+            textbooks—it's about building a dynamic and fulfilling university experience. Our campus is a place where
+            students can discover new passions, form lifelong friendships, and grow both academically and personally.
+            With a diverse and inclusive community, students have the opportunity to explore different cultures,
+            participate in leadership programs, and engage in meaningful projects. Whether you're collaborating on a
+            startup idea, organizing a charity event, or simply enjoying coffee with friends, every day brings something
+            new and exciting. We encourage students to make the most of their time here by balancing academic excellence
+            with extracurricular involvement. Whether you prefer quiet study sessions in the library, high-energy sports
+            competitions, or creative performances on stage, there's a space for everyone to thrive..
+        </p>
+        <div class="clubs-img">
+            <div class="box-clubs">
+                <h1>Clubs</h1>
+                <p>
+                    Clubs at Bright Future University offer students the chance to explore their passions and enhance
+                    their skills outside the classroom. With diverse options like academic societies, creative groups,
+                    sports teams, and leadership roles, students can engage with others who share similar interests.
+                    Whether through collaboration, competition, or community involvement, these clubs provide valuable
+                    experiences that help foster personal growth and professional development.
+                </p>
+                <a href="clubs.html">Clubs Hub <div class="fa fa-arrow-circle-right"></div> </a>
+            </div>
+        </div>
+        <br>
+        <div class="container-activity">
+            <div>
+                <h1>Activities</h1>
+                <p>
+                    At Bright Future University, student life is full of exciting activities and events that help
+                    students learn, grow, and connect beyond academics. Whether you want to explore new interests,
+                    develop skills, or simply have fun, our campus offers a variety of opportunities to get involved.
+                    Students can participate in sports tournaments, fitness programs, and outdoor adventures to stay
+                    active
+                    and healthy. For those passionate about creativity, we have art workshops, music
+                    performances, and theater productions that allow students to showcase their talents.
+                    Looking to expand your leadership and career skills? Join student-led organizations, debate clubs,
+                    and entrepreneurship programs to gain hands-on experience and make valuable connections. Every
+                    semester, the university organizes cultural festivals, networking events, and academic
+                    competitions to celebrate diversity and encourage personal growth. No matter your interests, there
+                    is always an event, club, or activity that will make your university experience more exciting and
+                    fulfilling.
+                </p>
+                <a href="activities.html">Explore Activities <div class="fa fa-arrow-circle-right"></div></a>
+
+            </div>
+            <div>
+                <img src="./images/activity.jpeg" alt="activities">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container-footer">
+            <div>
+                <img src="images/logo.jpeg" alt="logo">
+            </div>
+            <div class="name">
+                <h2>Bright <br> Future <br> University</h2>
+            </div>
+
+            <div>
+                <h2>Contact Us</h2>
+                <address>
+                    Email: <a href="mailto:webmaster@example.com">info@Bright Future</a><br>
+                    hotline:<a href="#"> +20 1123</a><br>
+                </address>
+                <a href="https://www.facebook.com" class="fa fa-facebook" target="_blank"></a>
+                <a href="https://www.instagram.com" class="fa fa-instagram" target="_blank"></a>
+                <a href="https://www.linkedin.com" class="fa fa-linkedin" target="_blank"></a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

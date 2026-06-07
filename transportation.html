@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transportation &#124; Bright Future University</title>
+  <link rel="icon" type="image/x-icon" href="/images/logo.jpeg">
+  <link rel="stylesheet" href="university.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="university.js" defer></script>
+
+</head>
+
+<body>
+
+  <header>
+    <div class="header">
+        <div class="header-left">
+            <div class="logo"><img src="images/logo.jpeg" alt="logo"></div>
+            <nav>
+                <ul>
+                    <li class="dropdown">
+                        <a href="index.html" class="dropbtn">Home &#9662;</a>
+                        <div class="dropdown-content">
+                            <a href="news&events.html">News&amp;Events</a>
+                        </div>
+                    </li>
+                    <li><a href="about-us.html"> About us</a></li>
+                    <li class="dropdown">
+                        <a href="admission.html" class="dropbtn">Admission &#9662;</a>
+                        <div class="dropdown-content">
+                            <a href="apply-now.html">Apply Now</a>
+                            <a href="transportation.html">Transportation</a>
+                            <a href="dorms.html">Dorms</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="academic.html" class="dropbtn">Academic &#9662;</a>
+                        <div class="dropdown-content">
+                            <a href="faculties.html">Faculties</a>
+                            <a href="internships.html">Internships</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="student-life.html" class="dropbtn">Student life &#9662;</a>
+                        <div class="dropdown-content">
+                            <a href="clubs.html">Clubs</a>
+                            <a href="activities.html">Activities</a>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="search-container">
+            <input type="text" placeholder="Search...">
+            <button class="fa fa-search"></button>
+
+        </div>
+
+        <button class="signup-button" onclick="openSignupForm()">Sign Up</button>
+        <div id="signUpModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <form>
+                    <label for="first-name">First Name:</label>
+                    <input type="text" id="first-name" name="first-name" required>
+
+                    <label for="last-name">Last Name:</label>
+                    <input type="text" id="last-name" name="last-name" required>
+
+                    <fieldset>
+                        <legend>Gender</legend>
+                        <input type="radio" name="Gender" id="Male" value="male">Male<br>
+                        <input type="radio" name="Gender" id="Female" value="female">Female
+                    </fieldset>
+
+                    <label for="BDate">Birth Date</label>
+                    <input type="date" name="BDate" id="BDate">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+
+                    <button type="submit">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> &gt; <a href="admission.html">Admission</a> &gt; Transportation
+  </div>
+</header>
+
+<main id="body-trans">
+  <div class="table-info">
+    <h2>University Transportation Details</h2>
+    <p>We provide transportation services to several cities to ensure students' safety and convenience. Below are the details of the available routes, annual fees, and bus numbers.</p>
+  </div>
+
+  <table class="centered-table">
+    <thead>
+      <tr>
+        <th class="rounded-left">City or Town</th>
+        <th>Annual Fees</th>
+        <th class="rounded-right">Bus Number</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Maadi</td><td>20000 EGP</td><td>169</td></tr>
+      <tr><td>Sharkya</td><td>19000 EGP</td><td>122</td></tr>
+      <tr><td>Nasr City</td><td>15000 EGP</td><td>123</td></tr>
+      <tr><td>Mohandseen</td><td>12000 EGP</td><td>144</td></tr>
+      <tr><td>Tagamoa</td><td>10000 EGP</td><td>156</td></tr>
+      <tr><td>Zahraa</td><td>20000 EGP</td><td>146</td></tr>
+      <tr><td>Rehab</td><td>12000 EGP</td><td>167</td></tr>
+      <tr><td>Suez</td><td>19000 EGP</td><td>167</td></tr>
+      <tr><td>Gharbeia</td><td>20000 EGP</td><td>155</td></tr>
+    </tbody>
+  </table>
+
+
+  <button onclick="openForm()" class="show-form-button">Transportation Registration Form</button>
+
+  <div id="popupForm" class="popup-form">
+    <div class="popup-content">
+      <span class="close-transportation" onclick="closeForm()">&times;</span>
+      <h2>Transportation Registration</h2>
+      <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="city">Select Your City:</label>
+        <select id="city" name="city" required>
+          <option value="">Select...</option>
+          <option value="Maadi">Maadi</option>
+          <option value="Sharkya">Sharkya</option>
+          <option value="Nasr City">Nasr City</option>
+          <option value="Mohandseen">Mohandseen</option>
+          <option value="Tagamoa">Tagamoa</option>
+          <option value="Zahraa">Zahraa</option>
+          <option value="Rehab">Rehab</option>
+          <option value="Suez">Suez</option>
+          <option value="Gharbeia">Gharbeia</option>
+        </select>
+
+        <input type="submit" value="Submit">
+      </form>
+    </div>
+  </div>
+
+  
+  <footer>
+    <div class="container-footer">
+        <div>
+            <img src="images/logo.jpeg" alt="logo">
+        </div>
+        <div class="name">
+            <h2>Bright <br> Future <br> University</h2>
+        </div>
+
+        <div>
+            <h2>Contact Us</h2>
+            <address>
+                Email: <a href="mailto:webmaster@example.com">info@Bright Future</a><br>
+                hotline:<a href="#"> +20 1123</a><br>
+            </address>
+            <a href="https://www.facebook.com" class="fa fa-facebook" target="_blank"></a>
+            <a href="https://www.instagram.com" class="fa fa-instagram" target="_blank"></a>
+            <a href="https://www.linkedin.com" class="fa fa-linkedin" target="_blank"></a>
+        </div>
+    </div>
+</footer>
+
+
+</main>
+
+</body>
+</html>

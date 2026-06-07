@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>News &amp; Events | Bright Future University</title>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="/images/logo.jpeg">
+    <link rel="stylesheet" href="university.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="university.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <div class="header-left">
+                <div class="logo"><img src="images/logo.jpeg" alt="logo"></div>
+                <nav>
+                    <ul>
+                        <li class="dropdown">
+                            <a href="index.html" class="dropbtn">Home &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="news&events.html">News&amp;Events</a>
+                            </div>
+                        </li>
+                        <li><a href="about-us.html"> About us</a></li>
+                        <li class="dropdown">
+                            <a href="admission.html" class="dropbtn">Admission &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="apply-now.html">Apply Now</a>
+                                <a href="transportation.html">Transportation</a>
+                                <a href="dorms.html">Dorms</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="academic.html" class="dropbtn">Academic &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="faculties.html">Faculties</a>
+                                <a href="internships.html">Internships</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="student-life.html" class="dropbtn">Student life &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="clubs.html">Clubs</a>
+                                <a href="activities.html">Activities</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button class="fa fa-search"></button>
+
+            </div>
+
+            <button class="signup-button" onclick="openSignupForm()">Sign Up</button>
+            <div id="signUpModal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <form>
+                        <label for="first-name">First Name:</label>
+                        <input type="text" id="first-name" name="first-name" required>
+
+                        <label for="last-name">Last Name:</label>
+                        <input type="text" id="last-name" name="last-name" required>
+
+                        <fieldset>
+                            <legend>Gender</legend>
+                            <input type="radio" name="Gender" id="Male" value="male">Male<br>
+                            <input type="radio" name="Gender" id="Female" value="female">Female
+                        </fieldset>
+
+                        <label for="BDate">Birth Date</label>
+                        <input type="date" name="BDate" id="BDate">
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required>
+
+                        <button type="submit">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> &gt; News &amp; Events
+        </div>
+    </header>
+    <div class="image"><img src="images/image.jpg" alt="uni" class="img"></div>
+    <main>
+        <section class="news-events">
+            <h1>News &amp; Events</h1>
+
+            <div class="layout-container">
+                <div class="top-images-container">
+                    <div class="top-image-box">
+                        <img src="images/night-outdoor.png" alt="outdoor night" class="top-image">
+                        <p><strong>BrightFuture University buzzed with excitement as students immersed themselves in the annual
+                         Welcome Week celebrations.
+                         The campus came alive with a variety of engaging activities designed to foster connections
+                         and build community among new and returning students. 
+                         From energetic outdoor games on the campus green to informative orientation sessions and lively social gatherings, 
+                         the week offered something for everyone. Students enthusiastically participated in an outdoor movie night under the stars,
+                        creating a strong sense of belonging and setting a positive tone for the academic year ahead. 
+                        The infectious energy and spirit of collaboration on display truly embody the BrightFuture University experience.
+                         </strong></p>
+                    </div>
+                    <div class="top-image-box">
+                        <img src="images/ramdan.png" alt="ramdan-vibes" class="top-image">
+                        <p><strong>The spirit of Ramadan filled the BrightFuture University campus as students, faculty, 
+                            and staff came together for a special Iftar celebration. The evening was a vibrant display of community, 
+                            with attendees sharing a traditional meal, engaging in meaningful conversations, 
+                            and reflecting on the significance of the holy month. The  beautifully decorated venue, delicious food, shared prayers
+                            created a warm and welcoming atmosphere,
+                             highlighting BrightFuture University's commitment to inclusivity and cultural understanding. 
+                            The event served as a reminder of the importance of togetherness and reflection during Ramadan. </strong></p>
+                    </div>
+                </div>
+
+                <div class="bottom-image-box">
+                    <img src="images/stand-up-comedy.jpg" alt="stand-up comedy" class="bottom-image">
+                    <p><strong>BrightFuture University students, faculty, and guests enjoyed a night filled 
+                        with laughter at the recent Stand-Up Comedy Night held on [7 april].
+                      The event showcased the comedic talents of both BrightFuture students,
+                      providing a welcome break and fostering a strong sense of community on campus.
+                      The enthusiastic audience thoroughly enjoyed the evening,
+                       making it a memorable and fun-filled experience for everyone who attended.
+                      Stay tuned for more exciting events at BrightFuture University!
+                      </strong></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container-footer">
+            <div>
+                <img src="images/logo.jpeg" alt="Bright Future University logo">
+            </div>
+            <div class="name">
+                <h2>Bright <br> Future <br> University</h2>
+            </div>
+
+            <div>
+                <h2>Contact Us</h2>
+                <address>
+                    Email: <a href="mailto:info@BrightFuture.com">info@BrightFuture.com</a><br>
+                    Hotline: <a href="tel:+201123">+20 1123</a><br>
+                </address>
+                <a href="https://www.facebook.com" class="fa fa-facebook" target="_blank"></a>
+                <a href="https://www.instagram.com" class="fa fa-instagram" target="_blank"></a>
+                <a href="https://www.linkedin.com" class="fa fa-linkedin" target="_blank"></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/x-icon" href="/images/logo.jpeg">
+    <title>Dorms &#124; Bright Future University</title>
+    <link rel="stylesheet" href="university.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="university.js" defer></script>
+
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <div class="header-left">
+                <div class="logo"><img src="images/logo.jpeg" alt="logo"></div>
+                <nav>
+                    <ul>
+                        <li class="dropdown">
+                            <a href="index.html" class="dropbtn">Home &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="news&events.html">News&amp;Events</a>
+                            </div>
+                        </li>
+                        <li><a href="about-us.html"> About us</a></li>
+                        <li class="dropdown">
+                            <a href="admission.html" class="dropbtn">Admission &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="apply-now.html">Apply Now</a>
+                                <a href="transportation.html">Transportation</a>
+                                <a href="dorms.html">Dorms</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="academic.html" class="dropbtn">Academic &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="faculties.html">Faculties</a>
+                                <a href="internships.html">Internships</a>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="student-life.html" class="dropbtn">Student life &#9662;</a>
+                            <div class="dropdown-content">
+                                <a href="clubs.html">Clubs</a>
+                                <a href="activities.html">Activities</a>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button class="fa fa-search"></button>
+
+            </div>
+
+            <button class="signup-button" onclick="openSignupForm()">Sign Up</button>
+            <div id="signUpModal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <form>
+                        <label for="first-name">First Name:</label>
+                        <input type="text" id="first-name" name="first-name" required>
+
+                        <label for="last-name">Last Name:</label>
+                        <input type="text" id="last-name" name="last-name" required>
+
+                        <fieldset>
+                            <legend>Gender</legend>
+                            <input type="radio" name="Gender" id="Male" value="male">Male<br>
+                            <input type="radio" name="Gender" id="Female" value="female">Female
+                        </fieldset>
+
+                        <label for="BDate">Birth Date</label>
+                        <input type="date" name="BDate" id="BDate">
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required>
+
+                        <button type="submit">Sign Up</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> &gt; <a href="admission.html"> Admission </a>&gt; Dorms
+        </div>
+    </header>
+
+
+    <h1>Welcome to Our Student Housing</h1>
+    <p>At <strong>Bright Future University</strong>, we recognize the importance of a comfortable and conducive living
+        environment in supporting academic excellence. Our student housing facilities offer modern, secure, and
+        well-equipped accommodations tailored to enhance your university experience.</p>
+
+    <h2>Room Options</h2>
+    <p>We provide a range of housing options to cater to the diverse needs of our students:</p>
+
+    <ul>
+        <li><strong>Single Room</strong> - Designed for students who value privacy, focus, and personal space. Each
+            single room includes essential furniture such as a bed, study desk, chair, and wardrobe, ensuring a
+            productive and comfortable living environment.</li>
+        <li><strong>Double Room</strong> - Perfect for students who thrive in a shared living space while fostering
+            academic collaboration and social engagement. These rooms promote a sense of community, offering all
+            necessary furnishings for a balanced and enriching student experience.</li>
+    </ul>
+
+    <p>All housing units are equipped with high-speed internet, study-friendly lighting, and access to communal
+        facilities such as lounges, kitchens, and laundry services. Our residence halls are strategically located within
+        close proximity to campus resources, making it convenient for students to engage in academic and extracurricular
+        activities.</p>
+
+    <p>Explore our student housing options today and become part of a dynamic and diverse university community!</p>
+
+    <h2>Room Preview</h2>
+    <p>Take a look at our comfortable room options:</p>
+    <img src="images/img.single.png" width="400" height="265" alt="Single Room">
+    <img src="images/double.img.png" width="400" height="265" alt="Double Room">
+
+    <h2>State-of-the-Art Amenities</h2>
+    <p>Our student residences are equipped with world-class facilities that support both academic and recreational
+        needs. These include:</p>
+
+    <ul>
+        <li><strong>Fully Equipped Kitchen</strong> - Designed for students who prefer to prepare their own meals, our
+            kitchen facilities are maintained to the highest hygiene standards and include modern appliances for
+            convenience.</li>
+        <li><strong>Administrative Office</strong> - A dedicated student support center is available within the housing
+            complex to provide assistance with housing-related matters and ensure a seamless residential experience.
+        </li>
+        <li><strong>Entertainment Room</strong> - Our student lounge areas are furnished with comfortable seating,
+            large-screen televisions, and recreational games to foster relaxation and social interaction.</li>
+        <li><strong>Fitness Center</strong> - Maintaining a healthy lifestyle is essential for academic success. Our
+            on-site gym is equipped with state-of-the-art fitness equipment, offering students the opportunity to engage
+            in regular exercise and wellness activities.</li>
+        <li><strong>Green Spaces</strong> - The residence halls feature beautifully landscaped outdoor areas, perfect
+            for relaxation, group discussions, and studying in a tranquil environment.</li>
+    </ul>
+
+    <h2>Safety and Security</h2>
+    <p>At Bright Future University, student safety is a top priority. Our housing facilities are equipped with
+        comprehensive security measures to ensure a safe and secure environment for all residents. These measures
+        include:</p>
+
+    <ul>
+        <li><strong>24/7 Security Monitoring</strong> - Our housing complexes are equipped with advanced security
+            surveillance systems and patrolled by trained security personnel around the clock.</li>
+        <li><strong>Secure Entry System</strong> - Access to student residences is strictly regulated through a key-card
+            or biometric entry system, ensuring that only authorized individuals can enter.</li>
+        <li><strong>Housekeeping Services</strong> - Regular maintenance and cleaning services are provided to uphold a
+            high standard of cleanliness and hygiene in common areas and living spaces.</li>
+    </ul>
+
+    <h2>A Vibrant Residential Community</h2>
+    <p>Living on campus is more than just having a place to stay—it's about being part of a dynamic and inclusive
+        student community. Our residential life program encourages student engagement through organized events, study
+        groups, and mentorship programs, helping students build meaningful connections and enrich their university
+        experience.</p>
+
+    <p>We invite you to explore our student housing options and become part of a thriving academic and social
+        environment at <strong>Bright Future University</strong>. Whether you seek solitude for focused studies or a
+        lively atmosphere to engage with peers, our accommodations are designed to support your academic journey and
+        personal development.</p>
+
+    <h2>Accommodation Fees</h2>
+    <h3>For the academic year 2024-2025</h3>
+
+    <table class="dorm-table">
+        <thead>
+            <tr>
+                <th>Room Type</th>
+                <th>Egyptian</th>
+                <th>Non-Egyptian</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Single Room</td>
+                <td>75,000 EGP</td>
+                <td>1,500 £</td>
+            </tr>
+            <tr>
+                <td>Double Room</td>
+                <td>50,000 EGP</td>
+                <td>900 £</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Dormitory Application Form</h2>
+    <p>Please fill out the form below to apply for student housing.</p>
+
+    <form action="#" method="post" class="dorm-form">
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="phone">Your Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="parentPhone">Parent's Phone Number:</label><br>
+        <input type="tel" id="parentPhone" name="parentPhone" required><br><br>
+
+        <label for="address">Home Address:</label><br>
+        <textarea id="address" name="address" rows="3" required></textarea><br><br>
+
+        <label for="faculty">Faculty:</label><br>
+        <input type="text" id="faculty" name="faculty" required><br><br>
+
+        <label for="year">Degree Year:</label><br>
+        <select id="year" name="year" required>
+            <option value="">-- Select Year --</option>
+            <option value="1st">1st Year</option>
+            <option value="2nd">2nd Year</option>
+            <option value="4th">4th Year</option>
+            <option value="5th">5th Year</option>
+            <option value="6th">6th Year</option>
+        </select><br><br>
+
+        <button type="submit">Submit Application</button>
+    </form>
+
+    <p><strong>Welcome to a place where you can live, learn, and grow!</strong></p>
+    <footer>
+        <div class="container-footer">
+            <div>
+                <img src="images/logo.jpeg" alt="logo">
+            </div>
+            <div class="name">
+                <h2>Bright <br> Future <br> University</h2>
+            </div>
+
+            <div>
+                <h2>Contact Us</h2>
+                <address>
+                    Email: <a href="mailto:webmaster@example.com">info@Bright Future</a><br>
+                    hotline:<a href="#"> +20 1123</a><br>
+                </address>
+                <a href="https://www.facebook.com" class="fa fa-facebook" target="_blank"></a>
+                <a href="https://www.instagram.com" class="fa fa-instagram" target="_blank"></a>
+                <a href="https://www.linkedin.com" class="fa fa-linkedin" target="_blank"></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
